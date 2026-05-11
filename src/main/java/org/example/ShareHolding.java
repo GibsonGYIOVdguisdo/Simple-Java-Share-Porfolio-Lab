@@ -5,26 +5,26 @@ public class ShareHolding {
     int price;
     int amount;
 
-    ShareHolding(String name, int price, int amount){
+    ShareHolding(String name, int amount, int price){
         this.name = name;
         this.price = price;
         this.amount = amount;
     }
 
     String getName(){
-        return "";
+        return this.name;
     }
 
     int getPrice(){
-        return -1;
+        return this.price;
     }
 
     int getAmount(){
-        return -1;
+        return this.amount;
     }
 
     int getValue(){
-        return -1;
+        return this.price * this.amount;
     }
 
 }
