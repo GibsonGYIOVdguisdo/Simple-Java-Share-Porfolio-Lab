@@ -2,12 +2,12 @@ package org.example;
 
 public class ShareHolding {
     String name;
-    int price;
+    Sterling price;
     int amount;
 
     ShareHolding(String name, int amount, int price){
         this.name = name;
-        this.price = price;
+        this.price = new Sterling(price);
         this.amount = amount;
     }
 
@@ -16,7 +16,7 @@ public class ShareHolding {
     }
 
     int getPrice(){
-        return this.price;
+        return this.price.getValue();
     }
 
     int getAmount(){
@@ -24,7 +24,7 @@ public class ShareHolding {
     }
 
     int getValue(){
-        return this.price * this.amount;
+        return this.price.getValue() * this.amount;
     }
 
 }
